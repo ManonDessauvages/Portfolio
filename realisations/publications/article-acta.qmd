@@ -1,0 +1,11 @@
+---
+title: "Article scientifique issu des travaux à l'ACTA"
+description: "Contribution aux schémas, à la rédaction et à la synthèse"
+categories: [Article]
+date: "2025-01-01"
+projet: acta-bsv
+---
+
+*À compléter : résumé, lien officiel (DOI, HAL, programme du congrès…), puis le PDF dans le dossier `documents/` si la diffusion est autorisée.*
+
+Projet associé : voir la fiche du projet.

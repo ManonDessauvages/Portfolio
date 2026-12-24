@@ -1,0 +1,8 @@
+---
+title: "Contact"
+toc: false
+---
+
+- Courriel : *à compléter*
+- LinkedIn : *à compléter*
+- [Télécharger mon CV](documents/cv.pdf)

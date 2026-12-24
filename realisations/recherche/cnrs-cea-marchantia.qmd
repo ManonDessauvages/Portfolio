@@ -1,0 +1,20 @@
+---
+title: "Stage CNRS / CEA Grenoble"
+subtitle: "Extraction d'ADN chez Marchantia polymorpha"
+description: "Adaptation de protocoles pour développer une méthode d'extraction d'ADN chez Marchantia polymorpha"
+ordre: 3
+# image: ../../images/cnrs-cea-marchantia.jpg
+toc: true
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*

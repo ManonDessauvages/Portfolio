@@ -1,0 +1,11 @@
+---
+title: "Podcast « Les Inspirantes »"
+description: "Participation à un podcast autour du projet tutoré (en préparation : fichier à retrouver, diffusion à vérifier)"
+categories: [Podcast]
+date: "2024-01-01"
+projet: oad-vigne
+---
+
+*À compléter : résumé, lien officiel (DOI, HAL, programme du congrès…), puis le PDF dans le dossier `documents/` si la diffusion est autorisée.*
+
+Projet associé : voir la fiche du projet.

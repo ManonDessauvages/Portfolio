@@ -1,0 +1,11 @@
+---
+title: "Conseil agricole et accompagnement"
+description: "Expérience du terrain, relation avec les professionnels, accompagnement des productions"
+toc: false
+listing:
+  contents: "*.qmd"
+  type: grid
+  grid-columns: 2
+  sort: "ordre"
+  fields: [image, title, subtitle, description]
+---

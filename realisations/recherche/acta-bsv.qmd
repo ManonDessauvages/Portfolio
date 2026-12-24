@@ -1,0 +1,33 @@
+---
+title: "Mémoire de fin d'études – ACTA"
+subtitle: "Analyse de risque phytosanitaire dans les BSV"
+description: "Formalisation du processus d'analyse de risque phytosanitaire dans les Bulletins de Santé du Végétal"
+ordre: 1
+# image: ../../images/acta-bsv.jpg
+toc: true
+listing:
+  - id: pubs-acta-bsv
+    contents: "../publications/*.qmd"
+    include:
+      projet: acta-bsv
+    type: table
+    sort: "date desc"
+    fields: [date, title, categories]
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*
+
+## Publications et communications associées
+
+::: {#pubs-acta-bsv}
+:::

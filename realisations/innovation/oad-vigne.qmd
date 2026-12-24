@@ -1,0 +1,33 @@
+---
+title: "Projet tutoré – Outil d'aide à la décision"
+subtitle: "Reconnaissance des maladies de la vigne"
+description: "Conception initiale d'un OAD, étude de marché, réorientation vers un outil pédagogique et cahier des charges"
+ordre: 1
+# image: ../../images/oad-vigne.jpg
+toc: true
+listing:
+  - id: pubs-oad-vigne
+    contents: "../publications/*.qmd"
+    include:
+      projet: oad-vigne
+    type: table
+    sort: "date desc"
+    fields: [date, title, categories]
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*
+
+## Publications et communications associées
+
+::: {#pubs-oad-vigne}
+:::

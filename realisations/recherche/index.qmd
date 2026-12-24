@@ -1,0 +1,11 @@
+---
+title: "Recherche et expérimentation"
+description: "Santé du végétal, phytopathologie et approches scientifiques"
+toc: false
+listing:
+  contents: "*.qmd"
+  type: grid
+  grid-columns: 2
+  sort: "ordre"
+  fields: [image, title, subtitle, description]
+---

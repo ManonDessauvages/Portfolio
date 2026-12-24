@@ -1,0 +1,28 @@
+---
+title: "Titre du projet"
+subtitle: "Sous-titre court"
+description: "Une phrase de résumé (affichée sur la carte)"
+ordre: 10            # position dans la rubrique (1 = premier)
+image: ../../images/mon-projet.jpg
+toc: true
+# Pour afficher automatiquement les publications liées, décommente :
+# listing:
+#   - id: pubs-mon-projet
+#     contents: "../publications/*.qmd"
+#     include:
+#       projet: mon-projet
+#     type: table
+#     sort: "date desc"
+#     fields: [date, title, categories]
+---
+
+## Contexte
+
+## Méthodologie
+
+## Résultats
+
+## Publications et communications associées
+
+::: {#pubs-mon-projet}
+:::

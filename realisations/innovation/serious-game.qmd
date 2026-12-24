@@ -1,0 +1,20 @@
+---
+title: "Projet de serious game"
+subtitle: "Réflexion conceptuelle et conception"
+description: "Conception et présentation du projet (état d'avancement à préciser)"
+ordre: 2
+# image: ../../images/serious-game.jpg
+toc: true
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*

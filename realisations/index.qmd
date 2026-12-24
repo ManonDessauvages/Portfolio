@@ -1,0 +1,18 @@
+---
+title: "Réalisations"
+toc: false
+---
+
+Mes travaux sont regroupés en quatre rubriques.
+
+## [Recherche et expérimentation](recherche/index.qmd)
+Santé du végétal, phytopathologie et approches scientifiques.
+
+## [Conseil agricole et accompagnement](conseil/index.qmd)
+Expérience de terrain et relation avec les professionnels.
+
+## [Innovation et conception d'outils](innovation/index.qmd)
+Conception et évolution de projets et d'outils.
+
+## [Publications et communications](publications/index.qmd)
+Articles, présentations et productions issues de mes travaux.

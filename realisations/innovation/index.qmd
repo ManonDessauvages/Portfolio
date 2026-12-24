@@ -1,0 +1,11 @@
+---
+title: "Innovation et conception d'outils"
+description: "Imaginer, concevoir et faire évoluer des projets"
+toc: false
+listing:
+  contents: "*.qmd"
+  type: grid
+  grid-columns: 2
+  sort: "ordre"
+  fields: [image, title, subtitle, description]
+---

@@ -1,0 +1,28 @@
+---
+title: "Manon Dessauvages"
+subtitle: "AGRONOMIE · SANTÉ DU VÉGÉTAL · CONSEIL"
+toc: false
+---
+
+## Présentation
+
+*À compléter : 4 à 6 lignes sur ton positionnement (qui tu es, ce que tu fais, ce que tu recherches).*
+
+## Mon positionnement
+
+*À compléter : tes domaines d'expertise (agronomie, santé du végétal, phytopathologie, conseil technique) et ce qui te distingue.*
+
+## Parcours en bref
+
+*À compléter : 3 ou 4 repères clés, avec un lien vers la page [Parcours](parcours.qmd).*
+
+## Explorer mes réalisations
+
+- [Recherche et expérimentation](realisations/recherche/index.qmd)
+- [Conseil agricole et accompagnement](realisations/conseil/index.qmd)
+- [Innovation et conception d'outils](realisations/innovation/index.qmd)
+- [Publications et communications](realisations/publications/index.qmd)
+
+## CV
+
+[Télécharger mon CV](documents/cv.pdf)

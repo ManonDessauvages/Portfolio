@@ -1,0 +1,20 @@
+---
+title: "FREDON AuRA"
+subtitle: "Surveillance sanitaire du vignoble"
+description: "Prospections collectives et encadrement de groupes dans la lutte contre la flavescence dorée"
+ordre: 2
+# image: ../../images/fredon-aura.jpg
+toc: true
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*

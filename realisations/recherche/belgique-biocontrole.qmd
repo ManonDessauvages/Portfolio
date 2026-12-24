@@ -1,0 +1,20 @@
+---
+title: "Stage en Belgique – Biocontrôle bactérien"
+subtitle: "Betterave et vigne"
+description: "Étude de stratégies de biocontrôle bactérien sur betterave et vigne"
+ordre: 2
+# image: ../../images/belgique-biocontrole.jpg
+toc: true
+---
+
+## Contexte
+
+*À compléter : cadre, structure d'accueil, durée, objectif.*
+
+## Méthodologie
+
+*À compléter : démarche et méthodes employées.*
+
+## Résultats
+
+*À compléter : résultats, livrables, apports.*

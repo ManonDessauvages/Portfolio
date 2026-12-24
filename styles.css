@@ -1,0 +1,7 @@
+/*-- scss:defaults --*/
+$primary: #3b6e4f;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+.sous-titre { letter-spacing: .12em; color: #3b6e4f; font-weight: 600; }
+.quarto-grid-item .card-title { font-size: 1.1rem; }

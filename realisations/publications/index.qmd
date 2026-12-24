@@ -1,0 +1,11 @@
+---
+title: "Publications et communications"
+description: "Répertoire des productions issues de mes travaux. Chaque production est aussi rattachée à son projet."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, categories, description]
+  categories: true
+---
