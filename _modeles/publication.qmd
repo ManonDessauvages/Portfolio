@@ -1,9 +1,0 @@
----
-title: "Titre de la publication"
-description: "Une phrase de résumé"
-categories: [Article]     # Article, Communication ou Podcast
-date: "2025-01-01"
-projet: acta-bsv          # identifiant du projet = nom du fichier du projet, sans .qmd
----
-
-Résumé, lien officiel (DOI, HAL…), PDF dans documents/ si autorisé.
