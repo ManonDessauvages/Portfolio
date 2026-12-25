@@ -1,11 +1,24 @@
 ---
 title: "Publications et communications"
-description: "Répertoire des productions issues de mes travaux. Chaque production est aussi rattachée à son projet."
-toc: false
+description: "Répertoire des productions issues de mes travaux. Chacune est aussi rattachée aux projets concernés."
 listing:
+  id: liste
   contents: "*.qmd"
   type: table
-  sort: "date desc"
-  fields: [date, title, categories, description]
+  sort: "annee desc"
   categories: true
+  sort-ui: false
+  fields: [annee, title, categories, description]
+  field-display-names:
+    annee: "Année"
+    title: "Titre"
+    categories: "Type"
+    description: "Description"
 ---
+
+::: {.bloc-vide}
+Les premières publications seront référencées ici prochainement.
+:::
+
+::: {#liste}
+:::

@@ -1,20 +1,51 @@
 ---
-title: "Stage en Belgique – Biocontrôle bactérien"
+title: "Stage en Belgique – biocontrôle bactérien"
+description: "Étude de stratégies de biocontrôle bactérien sur betterave et vigne."
+categories: [Recherche et expérimentation]
 subtitle: "Betterave et vigne"
-description: "Étude de stratégies de biocontrôle bactérien sur betterave et vigne"
 ordre: 2
+draft: true
+# ---- Facultatif : décommente (retire le #) les lignes utiles ----
 # image: ../../images/belgique-biocontrole.jpg
-toc: true
+# statut: "Terminé"          # Terminé · En cours · En préparation
+# periode: "2025"
+# structure: ""
+# a-la-une: true             # affiche la fiche sur l'accueil (3 maximum)
+# ---- Bloc technique : ne pas modifier ----
+listing:
+  - id: pubs
+    contents: "../publications/*.qmd"
+    include:
+      projets: auto
+    type: table
+    sort: "annee desc"
+    sort-ui: false
+    filter-ui: false
+    fields: [annee, title, categories]
+    field-display-names:
+      annee: "Année"
+      title: "Titre"
+      categories: "Type"
 ---
 
 ## Contexte
 
-*À compléter : cadre, structure d'accueil, durée, objectif.*
+*À compléter.*
+
+## Ma contribution
+
+*À compléter.*
 
 ## Méthodologie
 
-*À compléter : démarche et méthodes employées.*
 
 ## Résultats
 
-*À compléter : résultats, livrables, apports.*
+*À compléter.*
+
+::: {.bloc-pubs}
+## Publications et communications associées
+
+::: {#pubs}
+:::
+:::

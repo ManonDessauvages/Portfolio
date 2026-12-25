@@ -1,28 +1,43 @@
 ---
 title: "Manon Dessauvages"
 subtitle: "AGRONOMIE · SANTÉ DU VÉGÉTAL · CONSEIL"
-toc: false
+title-block-banner: "#E7EEDC"
+title-block-banner-color: "#303A30"
+open-graph:
+  title: "Manon Dessauvages – Agronomie, santé du végétal, conseil"
+  description: "Portfolio professionnel : projets de recherche, de conseil agricole et d'innovation, publications et parcours."
+  image: images/apercu-partage.png
+twitter-card:
+  title: "Manon Dessauvages – Agronomie, santé du végétal, conseil"
+  description: "Portfolio professionnel : projets de recherche, de conseil agricole et d'innovation, publications et parcours."
+  image: images/apercu-partage.png
+listing:
+  id: une
+  contents: ["realisations/recherche/*.qmd", "realisations/conseil/*.qmd", "realisations/innovation/*.qmd"]
+  include:
+    a-la-une: true
+  type: grid
+  grid-columns: 3
+  max-items: 3
+  sort: ["ordre", "title"]
+  categories: false
+  fields: [image, title, subtitle, description, statut]
+  field-display-names:
+    statut: "Statut"
 ---
 
-## Présentation
+::: {.accroche}
+Agronome spécialisée en santé du végétal : de la phytopathologie au conseil technique auprès des professionnels agricoles.
+:::
 
-*À compléter : 4 à 6 lignes sur ton positionnement (qui tu es, ce que tu fais, ce que tu recherches).*
+::: {.acces}
+[Voir mon parcours et mon CV](parcours.qmd){.btn .btn-primary}
+[Me contacter](contact.qmd){.btn .btn-outline}
+:::
 
-## Mon positionnement
+::: {.bloc-une}
+## À la une
 
-*À compléter : tes domaines d'expertise (agronomie, santé du végétal, phytopathologie, conseil technique) et ce qui te distingue.*
-
-## Parcours en bref
-
-*À compléter : 3 ou 4 repères clés, avec un lien vers la page [Parcours](parcours.qmd).*
-
-## Explorer mes réalisations
-
-- [Recherche et expérimentation](realisations/recherche/index.qmd)
-- [Conseil agricole et accompagnement](realisations/conseil/index.qmd)
-- [Innovation et conception d'outils](realisations/innovation/index.qmd)
-- [Publications et communications](realisations/publications/index.qmd)
-
-## CV
-
-[Télécharger mon CV](documents/cv.pdf)
+::: {#une}
+:::
+:::

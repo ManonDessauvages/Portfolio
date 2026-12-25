@@ -1,18 +1,23 @@
 ---
 title: "Réalisations"
-toc: false
+description: "Tous mes projets, regroupés en trois catégories ; mes publications sont dans leur propre rubrique."
+listing:
+  id: liste
+  contents: ["recherche/*.qmd", "conseil/*.qmd", "innovation/*.qmd"]
+  type: grid
+  grid-columns: 2
+  sort: ["ordre", "title"]
+  categories: true
+  fields: [image, title, subtitle, description, categories, statut]
+  field-display-names:
+    statut: "Statut"
 ---
 
-Mes travaux sont regroupés en quatre rubriques.
+::: {.bloc-vide}
+Les premières réalisations seront publiées prochainement.
+:::
 
-## [Recherche et expérimentation](recherche/index.qmd)
-Santé du végétal, phytopathologie et approches scientifiques.
+::: {#liste}
+:::
 
-## [Conseil agricole et accompagnement](conseil/index.qmd)
-Expérience de terrain et relation avec les professionnels.
-
-## [Innovation et conception d'outils](innovation/index.qmd)
-Conception et évolution de projets et d'outils.
-
-## [Publications et communications](publications/index.qmd)
-Articles, présentations et productions issues de mes travaux.
+Mes [publications et communications](publications/index.qmd) sont regroupées dans leur propre rubrique et rattachées aux projets concernés.

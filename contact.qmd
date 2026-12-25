@@ -1,8 +1,9 @@
 ---
 title: "Contact"
-toc: false
+description: "Me contacter pour une candidature, une collaboration ou un échange professionnel."
 ---
 
-- Courriel : *à compléter*
-- LinkedIn : *à compléter*
-- [Télécharger mon CV](documents/cv.pdf)
+Pour un échange professionnel, une candidature ou une collaboration :
+
+- **Courriel :** *à compléter*
+- **LinkedIn :** *à compléter*

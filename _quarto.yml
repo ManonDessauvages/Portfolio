@@ -1,12 +1,16 @@
 project:
   type: website
   output-dir: _site
+  pre-render: scripts/preparer.py
 
 lang: fr
 
 website:
   title: "Manon Dessauvages"
-  description: "Agronomie · Santé du végétal · Conseil"
+  site-url: "https://manondessauvages.github.io/Portfolio"
+  description: "Portfolio professionnel – agronomie, santé du végétal, conseil."
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - text: "Accueil"
@@ -29,11 +33,14 @@ website:
         href: competences.qmd
       - text: "Contact"
         href: contact.qmd
-  page-footer: "© Manon Dessauvages"
+  page-footer:
+    left: "© Manon Dessauvages"
+    right:
+      - text: "Mentions légales"
+        href: mentions-legales.qmd
 
 format:
   html:
-    theme: [cosmo, styles.css]
-    toc: true
-    toc-title: "Sur cette page"
+    theme: [cosmo, styles.scss]
+    toc: false
     smooth-scroll: true
