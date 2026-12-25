@@ -1,0 +1,21 @@
+---
+title: "Conseil agricole et accompagnement"
+description: "Expérience du terrain, relation avec les professionnels, accompagnement des productions."
+listing:
+  id: liste
+  contents: "*.qmd"
+  type: grid
+  grid-columns: 2
+  sort: ["ordre", "title"]
+  categories: false
+  fields: [image, title, subtitle, description, statut]
+  field-display-names:
+    statut: "Statut"
+---
+
+::: {.bloc-vide}
+Les premières fiches de cette catégorie seront publiées prochainement.
+:::
+
+::: {#liste}
+:::

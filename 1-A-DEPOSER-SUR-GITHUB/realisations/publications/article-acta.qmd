@@ -1,0 +1,23 @@
+---
+title: "Article scientifique issu des travaux à l'ACTA"
+description: "Contribution aux schémas, à la rédaction et à la synthèse."
+categories: [Article]
+annee: 2025      # année seule : suffisant si la date exacte est inconnue
+projets: []        # exemple : [acta-bsv] ou [acta-bsv, oad-vigne]
+draft: true
+---
+
+## Résumé
+
+*À compléter.*
+
+## Ma contribution
+
+*À compléter.*
+
+## Accès
+
+*Lien officiel (DOI, HAL, programme…) et document si la diffusion est autorisée.*
+
+<!-- projets-auto -->
+<!-- /projets-auto -->

@@ -1,0 +1,28 @@
+---
+title: "Compétences"
+description: "Compétences agronomiques, scientifiques, techniques, numériques et transversales."
+---
+
+## Compétences agronomiques
+
+::: {.a-completer}
+À compléter.
+:::
+
+## Compétences scientifiques
+
+::: {.a-completer}
+À compléter.
+:::
+
+## Compétences techniques et numériques
+
+::: {.a-completer}
+À compléter.
+:::
+
+## Compétences transversales
+
+::: {.a-completer}
+À compléter.
+:::
