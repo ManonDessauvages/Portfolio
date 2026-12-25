@@ -31,7 +31,8 @@ Agronome spécialisée en santé du végétal : de la phytopathologie au conseil
 :::
 
 ::: {.acces}
-[Voir mon parcours et mon CV](parcours.qmd){.btn .btn-primary}
+[Réalisations](realisations/index.qmd){.btn .btn-primary}
+[Voir mon parcours et mon CV](parcours.qmd){.btn .btn-outline}
 [Me contacter](contact.qmd){.btn .btn-outline}
 :::
 
