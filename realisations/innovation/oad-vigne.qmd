@@ -1,15 +1,14 @@
 ---
-title: "Projet tutoré – outil d'aide à la décision"
-description: "Conception initiale d'un OAD, étude de marché, réorientation vers un outil pédagogique et rédaction d'un cahier des charges."
+title: "Projet tutoré – outil d'aide à la détermination des maladies de la vigne"
+description: "Conception collective d'un outil de détermination des maladies de la vigne à partir du stade phénologique puis des symptômes."
 categories: [Innovation et conception d'outils]
-subtitle: "Reconnaissance des maladies de la vigne"
+subtitle: "Méthode « en entonnoir » et fiches bioagresseurs"
 ordre: 1
-draft: true
-# ---- Facultatif : décommente (retire le #) les lignes utiles ----
-# image: ../../images/oad-vigne.jpg
+draft: true          # retire cette ligne quand la fiche est relue et prête à être publiée
 # statut: "Terminé"          # Terminé · En cours · En préparation
 # periode: "2025"
-# structure: ""
+structure: "Master APVV – Institut Agro Rennes-Angers (UE Biologie des bioagresseurs)"
+# image: ../../images/nom-du-fichier.jpg
 # a-la-une: true             # affiche la fiche sur l'accueil (3 maximum)
 # ---- Bloc technique : ne pas modifier ----
 listing:
@@ -30,15 +29,31 @@ listing:
 
 ## Contexte
 
-*À compléter.*
+Dans l'unité d'enseignement Biologie des bioagresseurs du Master APVV, le sujet de départ consistait à concevoir des fiches maladies pour une culture cible. Notre groupe de quatre étudiants est allé plus loin en construisant un outil d'aide à la détermination des maladies de la vigne, pensé pour être accessible à tous.
 
 ## Ma contribution
 
-*À compléter.*
+<!-- À compléter par Manon : fiches réalisées, clefs de détermination, mise en forme, coordination… -->
+*À compléter : ta part dans ce projet collectif de quatre étudiants.*
+
+## Méthodologie
+
+Une méthode **« en entonnoir »**, inspirée des clefs de détermination des flores, qui conduit progressivement à la bonne fiche :
+
+1. une **frise chronologique** montrant les maladies possibles selon le stade phénologique de la vigne ;
+2. un tri selon les **symptômes généraux** ;
+3. un tri selon les **symptômes affinés** (clef en cours de création).
+
+Chaque bioagresseur est décrit dans une fiche de structure homogène.
 
 ## Résultats
 
-*À compléter.*
+- Un dossier de 33 pages comprenant les trois clefs de détermination et **12 fiches bioagresseurs** : mildiou, oïdium, excoriose, maladies du bois, nécrose bactérienne, court-noué, pinot gris, pyrale, cochenille, phylloxéra, cicadelle verte et *Popillia japonica*, avec en annexe les adventices et des comparaisons de symptômes similaires.
+- L'intérêt pédagogique de l'outil, relevé par l'enseignante, a motivé la suite du projet : un podcast de valorisation, puis une étude des outils existants. Celle-ci a conduit à réorienter l'idée vers un outil pédagogique pour étudiants, développé dans le projet de serious game.
+
+## Ressources
+
+- [Dossier de l'outil de détermination (PDF, 33 pages)](../../documents/outil-determination-maladies-vigne.pdf)
 
 ::: {.bloc-pubs}
 ## Publications et communications associées

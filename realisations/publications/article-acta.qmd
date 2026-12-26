@@ -1,23 +1,26 @@
 ---
-title: "Article scientifique issu des travaux à l'ACTA"
-description: "Contribution aux schémas, à la rédaction et à la synthèse."
+title: "Formalisation du processus d'analyse de risque dans le cadre du Bulletin de Santé du Végétal"
+description: "Article rédigé pour la 14e Conférence internationale sur les maladies des plantes (CIMA – Végéphyl, Angers, décembre 2025)."
 categories: [Article]
-annee: 2025      # année seule : suffisant si la date exacte est inconnue
-projets: []        # exemple : [acta-bsv] ou [acta-bsv, oad-vigne]
-draft: true
+annee: 2025          # l'année suffit si la date exacte est inconnue
+projets: [acta-bsv]
+draft: true          # retire cette ligne quand la publication est relue et prête
 ---
+
+**Auteurs :** M. Dessauvages, M. Gayrard, F. Brun (Acta – les instituts techniques agricoles).
 
 ## Résumé
 
-*À compléter.*
+Depuis 2009, le réseau d'épidémiosurveillance produit le Bulletin de Santé du Végétal (BSV), qui indique aux agriculteurs et aux conseillers le niveau de risque de chaque bioagresseur pertinent. Chaque semaine, les rédacteurs doivent analyser de nombreuses données en très peu de temps, alors que l'étape d'analyse de risque est peu outillée et sans méthode officielle partagée. L'étude propose un cadre méthodologique générique, fondé sur l'analyse des besoins et des contraintes des acteurs du BSV et d'experts, à partir de trois cas d'étude (vigne, maraîchage et grandes cultures).
 
 ## Ma contribution
 
-*À compléter.*
+<!-- À valider ou ajuster par Manon -->
+Première autrice : rédaction de l'article à partir des résultats de mon mémoire de fin d'études, avec mes deux encadrants de l'Acta.
 
 ## Accès
 
-*Lien officiel (DOI, HAL, programme…) et document si la diffusion est autorisée.*
+- [Texte de l'article (PDF)](../../documents/cima-2025-article.pdf)
 
 <!-- projets-auto -->
 <!-- /projets-auto -->

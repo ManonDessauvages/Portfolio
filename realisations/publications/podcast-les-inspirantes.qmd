@@ -2,8 +2,8 @@
 title: "Podcast « Les Inspirantes »"
 description: "Participation à un podcast autour du projet tutoré."
 categories: [Podcast]
-annee: 2025      # année seule : suffisant si la date exacte est inconnue
-projets: []        # exemple : [acta-bsv] ou [acta-bsv, oad-vigne]
+annee: 2024      # année seule : suffisant si la date exacte est inconnue
+projets: [oad-vigne, serious-game]
 draft: true
 ---
 

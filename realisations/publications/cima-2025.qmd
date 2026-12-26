@@ -1,23 +1,26 @@
 ---
-title: "Présentation au CIMA 2025"
-description: "Communication sur l'analyse de risque phytosanitaire dans les BSV."
+title: "Présentation à la 14e CIMA – Végéphyl (Angers, 2025)"
+description: "Communication orale sur la formalisation de l'analyse de risque dans le Bulletin de Santé du Végétal, le 3 décembre 2025."
 categories: [Communication]
-annee: 2025      # année seule : suffisant si la date exacte est inconnue
-projets: []        # exemple : [acta-bsv] ou [acta-bsv, oad-vigne]
-draft: true
+annee: 2025          # l'année suffit si la date exacte est inconnue
+projets: [acta-bsv]
+draft: true          # retire cette ligne quand la publication est relue et prête
 ---
+
+**Événement :** 14e Conférence internationale sur les maladies des plantes (CIMA – Végéphyl), Angers, 2 au 4 décembre 2025. Présentation du 3 décembre 2025.
 
 ## Résumé
 
-*À compléter.*
+Présentation des résultats de mon mémoire : le contexte du BSV, la question de recherche (comment formaliser l'analyse de risque pour les organismes nuisibles non réglementés, de façon spécifique au BSV), la méthode (entretiens avec des experts et des acteurs du réseau, suivis de terrain) et le cadre générique obtenu.
 
 ## Ma contribution
 
-*À compléter.*
+<!-- À valider ou ajuster par Manon -->
+Présentation orale réalisée par mes soins.
 
 ## Accès
 
-*Lien officiel (DOI, HAL, programme…) et document si la diffusion est autorisée.*
+- [Diaporama de la présentation (PDF)](../../documents/cima-2025-presentation.pdf)
 
 <!-- projets-auto -->
 <!-- /projets-auto -->

@@ -1,15 +1,14 @@
 ---
 title: "Projet de serious game"
-description: "Conception et présentation du projet (état d'avancement à préciser)."
+description: "Cahier des charges et prototype d'un jeu sérieux pour apprendre le diagnostic en phytopathologie."
 categories: [Innovation et conception d'outils]
-subtitle: "Réflexion conceptuelle et conception"
+subtitle: "Découvrir la phytopathologie par la simulation de diagnostic"
 ordre: 2
-draft: true
-# ---- Facultatif : décommente (retire le #) les lignes utiles ----
-# image: ../../images/serious-game.jpg
-# statut: "Terminé"          # Terminé · En cours · En préparation
+draft: true          # retire cette ligne quand la fiche est relue et prête à être publiée
+statut: "En préparation"
 # periode: "2025"
-# structure: ""
+structure: "Master APVV – Institut Agro Rennes-Angers (projet professionnel)"
+# image: ../../images/nom-du-fichier.jpg
 # a-la-une: true             # affiche la fiche sur l'accueil (3 maximum)
 # ---- Bloc technique : ne pas modifier ----
 listing:
@@ -30,15 +29,31 @@ listing:
 
 ## Contexte
 
-*À compléter.*
+Projet professionnel du Master 2 APVV (parcours Écologie des interactions plantes-bioagresseurs), mené en décembre 2024 à la demande d'une enseignante-chercheuse de l'Institut Agro. L'idée est née de l'outil de détermination des maladies de la vigne et vise à faire découvrir la phytopathologie aux étudiants de L3 et de M1, puis, à terme, à tous les étudiants de biologie végétale. Le projet a été accompagné par des ingénieures pédagogiques de l'Institut Agro, avec des rendez-vous réguliers.
 
 ## Ma contribution
 
-*À compléter.*
+<!-- À compléter par Manon : rôle dans le groupe (cahier des charges, benchmark, questionnaire, scénario, prototype, présentation…) -->
+*À compléter : ta part dans ce projet collectif.*
 
-## Résultats
+## Méthodologie
 
-*À compléter.*
+1. **Lancement et parties prenantes** : cadrage avec la commanditaire et les ingénieures pédagogiques.
+2. **État de l'art** : étude comparative des outils de diagnostic existants (par exemple Ephytia et Plant Parent), qui a montré qu'un nouvel outil d'aide au diagnostic n'apporterait pas de valeur ajoutée aux professionnels, mais répondrait à un besoin pédagogique ; questionnaire auprès des étudiants ; définition des compétences à travailler.
+3. **Prototype** : scénario et maquette de l'interface du jeu (PowerPoint).
+
+## Résultats et état d'avancement
+
+- Un **cahier des charges** (rapport de 38 pages, décembre 2024) et un **prototype** de scénario : l'utilisateur choisit la parcelle, la saison et le climat, observe les stades phénologiques puis les symptômes sur les organes, et aboutit à une fiche maladie.
+- Un **podcast** de valorisation du projet.
+- **Statut :** le développement du jeu n'est pas engagé. La faisabilité technique et le financement restent à étudier (business plan, test du prototype auprès du public cible), et la reprise du projet est envisagée par les promotions suivantes du master.
+
+## Ressources
+
+- [Présentation orale du projet (PDF, 24 diapositives)](../../documents/oral-serious-game-2024.pdf)
+<!-- Rapport : quand le PDF est prêt dans documents/, retire les symboles de commentaire de la ligne suivante.
+- [Rapport et cahier des charges (PDF, 38 pages)](../../documents/rapport-serious-game-2024.pdf)
+-->
 
 ::: {.bloc-pubs}
 ## Publications et communications associées

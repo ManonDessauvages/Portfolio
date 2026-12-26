@@ -2,6 +2,8 @@ project:
   type: website
   output-dir: _site
   pre-render: scripts/preparer.py
+  resources:
+    - documents/*
 
 lang: fr
 
