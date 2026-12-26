@@ -27,7 +27,7 @@ listing:
 ---
 
 ::: {.accroche}
-Agronome spécialisée en santé du végétal : de la phytopathologie au conseil technique auprès des professionnels agricoles.
+Agronome spécialisée en santé du végétal : j’aime créer des liens entre connaissances scientifiques et réalité du terrain.
 :::
 
 ::: {.acces}
