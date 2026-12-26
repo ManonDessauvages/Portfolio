@@ -1,10 +1,9 @@
 ---
-title: "Mémoire de fin d'études – ACTA"
+title: "Mémoire de fin d'études – Acta"
 description: "Construction, avec les acteurs du réseau, d'un cadre méthodologique formalisant l'analyse de risque dans le Bulletin de Santé du Végétal."
 categories: [Recherche et expérimentation]
 subtitle: "Analyse de risque phytosanitaire dans les BSV"
 ordre: 1
-draft: true          # retire cette ligne quand la fiche est relue et prête à être publiée
 statut: "Terminé"
 periode: "2025"
 structure: "Acta – les instituts techniques agricoles (Lyon)"
@@ -29,31 +28,48 @@ listing:
 
 ## Contexte
 
-Le Bulletin de Santé du Végétal (BSV) est le bulletin gratuit du réseau français d'épidémiosurveillance : il informe agriculteurs et conseillers du niveau de risque lié aux bioagresseurs. Chaque semaine, ses rédacteurs doivent analyser de nombreuses données en un temps très court, sans méthode officielle partagée pour l'analyse de risque. Les pratiques varient fortement d'une filière et d'une région à l'autre, et le poste de rédacteur connaît un renouvellement fréquent.
+Le Bulletin de Santé du Végétal (BSV) est un bulletin d'information gratuit du réseau français d'épidémiosurveillance : il informe agriculteurs et conseillers du niveau de risque concernant les bioagresseurs présents dans la région. Chaque semaine, les rédacteurs de BSV doivent mobiliser et analyser de nombreuses données dans un délai contraint afin d’évaluer le risque phytosanitaire. Or, au moment de mon étude, aucun cadre méthodologique n’était spécifiquement formalisé pour l’analyse de risque des organismes nuisibles non réglementés dans les BSV. Les rédacteurs s’appuyaient sur leurs connaissances, leur expertise et leurs propres méthodes, avec des pratiques variables selon les filières et les régions. Le renouvellement régulier des rédacteurs renforçait le besoin d'établir une méthode d'analyse concrète et transférable.
 
 L'Acta, qui coordonne la rénovation du système d'information du « BSV 2.0 », a confié ce sujet de fin d'études dans le cadre du Master Biologie, Agrosciences (parcours Adaptation, Protection et Valorisation du Végétal, Institut Agro Rennes-Angers). Le mémoire a été soutenu le 25 juin 2025.
 
 ## Ma contribution
 
-<!-- À valider ou ajuster par Manon -->
-J'ai mené ce travail de bout en bout : état de l'art, entretiens semi-directifs, suivis de terrain, analyse des résultats, élaboration du cadre générique et rédaction du mémoire, avec l'appui de deux encadrants de l'Acta.
+J'ai conduit les différentes étapes de ce travail, de l'état de l'art à la formalisation du livrable, avec l'appui de mes deux encadrants à l'Acta.
+
+- Réaliser un état de l'art des méthodes d'analyse de risque phytosanitaire.
+- Concevoir et conduire des entretiens semi-directifs auprès des acteurs du réseau.
+- Participer à des suivis de terrain aux côtés de conseillers agricoles en charge de rédiger des BSV.
+- Structurer et analyser les données recueillies afin d'identifier les convergences et les spécificités des pratiques.
+- Élaborer un cadre méthodologique générique et concevoir les schémas de synthèse associés.
+- Animer des groupes de travail pour discuter, tester et améliorer le livrable.
+- Rédiger le mémoire et contribuer à la valorisation scientifique et technique des résultats.
 
 ## Méthodologie
 
-Une démarche qualitative et itérative, en trois étapes :
+Démarche qualitative et itérative, structurée en trois étapes :
 
-1. **Comprendre le réseau d'épidémiosurveillance** : bibliographie et entretiens.
-2. **Analyser le fonctionnement de trois filières contrastées** (vigne, maraîchage, grandes cultures) et les méthodes d'analyse de risque existantes.
-3. **Élaborer un cadre méthodologique générique**, avec les utilisateurs.
+1. **Comprendre le réseau d'épidémiosurveillance.** Étudier les méthodes d'analyse de risque existantes et échanger avec des professionnels institutionnels et agricoles pour identifier les enjeux de la démarche.
 
-Sources : 18 entretiens semi-directifs (6 experts de l'analyse de risque, 12 acteurs du BSV) et 3 suivis de terrain, dans trois régions (Bourgogne-Franche-Comté, Auvergne-Rhône-Alpes, Provence-Alpes-Côte d'Azur).
+2. **Analyser les pratiques de trois filières contrastées.** Explorer le fonctionnement des BSV en viticulture, maraîchage et grandes cultures à travers des recherches documentaires, des entretiens et des suivis de terrain auprès de conseillers impliqués dans leur rédaction.
+
+3. **Co-construire un cadre méthodologique générique.** Mettre en commun les résultats, identifier les étapes et les indicateurs partagés, puis soumettre le cadre proposé aux rédacteurs de BSV dans le cadre de groupes de travail.
+
+**Données mobilisées :** 18 entretiens semi-directifs (6 experts de l'analyse de risque et 12 acteurs du BSV) et 3 suivis de terrain, dans trois régions : Bourgogne-Franche-Comté, Auvergne-Rhône-Alpes et Provence-Alpes-Côte d'Azur.
+
+L'analyse des données s'est notamment appuyée sur des outils statistiques, dont FactoShiny, afin de mettre en évidence les convergences et les différences entre les pratiques.
 
 ## Résultats
 
-- Une définition de l'analyse de risque phytosanitaire propre au BSV, et la clarification des notions de **risque** et de **pression**.
-- Un **cadre générique** qui explicite les indicateurs de risque à prendre en compte, avec des actions pour recueillir les données utiles à leur évaluation.
-- Un support prérempli pour synthétiser les éléments permettant de communiquer sur l'analyse de risque.
-- **Limites et suite :** la définition n'est pas encore validée par un consensus d'experts et le cadre doit être testé par l'ensemble des acteurs. Il pourrait servir de base à une future formation proposée par l'Acta.
+- **Clarification des concepts :** proposition d'une définition de l'analyse de risque phytosanitaire appliquée aux BSV et clarification des notions de risque et de pression.
+
+- **Formalisation d'un cadre générique :** identification des indicateurs à considérer pour évaluer le risque phytosanitaire et proposition d'actions permettant de recueillir les données nécessaires à leur évaluation.
+
+- **Valorisation des travaux :** contribution à la rédaction d'un article scientifique, ainsi qu'à une communication orale présentée à la CIMA 2025, à Angers.
+
+- **Perspectives :** la définition proposée reste à consolider par un consensus d'experts et le cadre méthodologique doit être testé plus largement par les acteurs du réseau. Il pourrait notamment servir de base à une future formation proposée par l'Acta.
+
+- **Partenariat :** en prolongement de ce travail, j'ai initié un rapprochement entre l'Acta et l'Institut Agro Rennes-Angers afin d'harmoniser des fiches bioagresseurs existantes et de les adapter aux besoins des rédacteurs de BSV. Ces fiches sont réalisées par des étudiants du master, comme celles de mon projet d'outil vigne.
+
 
 ## Ressources
 
