@@ -1,8 +1,8 @@
 ---
 title: "Mémoire de fin d'études – Acta"
-description: "Construction, avec les acteurs du réseau, d'un cadre méthodologique formalisant l'analyse de risque dans le Bulletin de Santé du Végétal."
+description: "Construction d'un cadre méthodologique formalisant l'analyse de risque adapté au Bulletin de Santé du Végétal."
 categories: [Recherche et expérimentation]
-subtitle: "Analyse de risque phytosanitaire dans les BSV"
+subtitle: "Formalisation du processus d'analyse de risque dans le cadre des BSV"
 ordre: 1
 statut: "Terminé"
 periode: "2025"
