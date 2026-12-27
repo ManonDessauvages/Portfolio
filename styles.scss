@@ -81,3 +81,56 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid $soutenu; outline-offse
 .rubrique h3 a { text-decoration: none; }
 .rubrique p { margin: 0; font-size: .95rem; }
 .rubrique:hover { background: $pale; }
+
+/* Portrait dans le bandeau d'accueil */
+body.accueil-portfolio .quarto-title-banner .quarto-title {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 120px;
+  padding-right: 270px;
+  box-sizing: border-box;
+}
+
+body.accueil-portfolio .quarto-title-banner .quarto-title::after {
+  content: "";
+  position: absolute;
+  left: calc(100% - 120px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  background-image: url("images/Photo%20Pr%C3%A9sentation.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50%;
+  border: 3px solid $prairie;
+  box-shadow: 0 3px 12px rgba(48, 58, 48, .12);
+}
+
+/* Adaptation sur tablette */
+@media (max-width: 900px) {
+  body.accueil-portfolio .quarto-title-banner .quarto-title {
+    padding-right: 150px;
+  }
+}
+
+/* Adaptation sur mobile */
+@media (max-width: 700px) {
+  body.accueil-portfolio .quarto-title-banner .quarto-title {
+    width: 100%;
+    min-height: 0;
+    padding-right: 0;
+    padding-top: 95px;
+  }
+
+  body.accueil-portfolio .quarto-title-banner .quarto-title::after {
+    width: 80px;
+    height: 80px;
+    left: auto;
+    right: 0;
+    top: 0;
+    transform: none;
+  }
+}
