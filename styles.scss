@@ -109,18 +109,11 @@ body.accueil-portfolio .quarto-title-banner .quarto-title::after {
   box-shadow: none;
 }
 
-/* Adaptation sur mobile */
 @media (max-width: 700px) {
   body.accueil-portfolio .quarto-title-banner .quarto-title {
     min-height: 90px;
     padding-left: 105px;
   }
-
-  body.accueil-portfolio .quarto-title-banner .quarto-title::after {
-    width: 90px;
-    height: 90px;
-  }
-}
 
   body.accueil-portfolio .quarto-title-banner .quarto-title::after {
     width: 90px;
