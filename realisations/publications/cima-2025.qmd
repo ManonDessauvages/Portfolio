@@ -37,5 +37,9 @@ Présentation orale réalisée par mes soins, à partir des résultats de mon m�
 
 - [Diaporama de la présentation (PDF)](../../documents/cima-2025-presentation.pdf)
 
+## Publication associée
+
+[Article : Formalisation du processus d’analyse de risque dans le cadre du BSV](article-acta.qmd)
+
 <!-- projets-auto -->
 <!-- /projets-auto -->
