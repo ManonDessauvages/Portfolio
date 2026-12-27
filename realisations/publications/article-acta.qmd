@@ -33,5 +33,9 @@ In France since 2009, the epidemiological surveillance network has been producin
 
 - [Texte de l'article (PDF)](../../documents/cima-2025-article.pdf)
 
+## Communication associée
+
+[Présentation orale à la 14e CIMA – Végéphyl](cima-2025.qmd)
+
 <!-- projets-auto -->
 <!-- /projets-auto -->
