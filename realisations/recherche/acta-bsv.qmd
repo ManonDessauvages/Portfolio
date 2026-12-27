@@ -26,6 +26,8 @@ listing:
       categories: "Type"
 ---
 
+![Présentation orale à la CIMA 2025](../../images/Oral_CIMA-2025.png){fig-alt="Présentation orale à la CIMA 2025."}
+
 ## Contexte
 
 Le Bulletin de Santé du Végétal (BSV) est un bulletin d'information gratuit du réseau français d'épidémiosurveillance : il informe agriculteurs et conseillers du niveau de risque concernant les bioagresseurs présents dans la région. Chaque semaine, les rédacteurs de BSV doivent mobiliser et analyser de nombreuses données dans un délai contraint afin d’évaluer le risque phytosanitaire. Or, au moment de mon étude, aucun cadre méthodologique n’était spécifiquement formalisé pour l’analyse de risque des organismes nuisibles non réglementés dans les BSV. Les rédacteurs s’appuyaient sur leurs connaissances, leur expertise et leurs propres méthodes, avec des pratiques variables selon les filières et les régions. Le renouvellement régulier des rédacteurs renforçait le besoin d'établir une méthode d'analyse concrète et transférable.
