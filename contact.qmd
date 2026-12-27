@@ -5,5 +5,9 @@ description: "Me contacter pour une candidature, une collaboration ou un échang
 
 Pour un échange professionnel, une candidature ou une collaboration :
 
-- **Courriel :** *à compléter*
-- **LinkedIn :** *à compléter*
+- **Courriel :** [manon.dessauvages74@gmail.com](mailto:manon.dessauvages74@gmail.com)
+- **LinkedIn :** [linkedin.com/in/manon-dessauvages](https://www.linkedin.com/in/manon-dessauvages)
+- **Téléphone :** communiqué sur demande
+- **Localisation :** Savoie (73)
+
+[Télécharger mon CV (PDF)](documents/cv.pdf){.btn .btn-outline}

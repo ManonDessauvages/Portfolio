@@ -3,24 +3,59 @@ title: "Parcours"
 description: "Formation, expériences professionnelles et stages."
 ---
 
+[Télécharger mon CV (PDF)](documents/cv.pdf){.btn .btn-primary}
+
 ## Formation
 
-::: {.a-completer}
-À compléter à partir du CV : diplômes, du plus récent au plus ancien.
-:::
+**Master en Biologie-Agrosciences, mention Bien**
+Parcours Adaptation, Protection et Valorisation du Végétal (APVV, spécialité EIPB). Université de Rennes 1 / Institut Agro Rennes-Angers (35). 2023 – 2025.
+Certiphyto acquis au cours du master.
+
+**Licence Sciences du Vivant et de la Terre (SVT)**
+Université Grenoble-Alpes, UFR Chimie et Biologie, Saint-Martin-d'Hères (38). 2019 – 2023.
+
+**Baccalauréat technologique Hôtellerie-Restauration, mention Assez bien**
+École Hôtelière Internationale Savoie Léman, Thonon-les-Bains (74). 2015 – 2017.
 
 ## Expériences professionnelles et stages
 
-::: {.a-completer}
-À compléter à partir du CV : poste, structure, dates, missions principales, avec un lien vers la fiche de réalisation correspondante lorsqu'elle existe.
-:::
+<!-- Pour relier une expérience à sa fiche de réalisation, ajoute à la fin de la ligne : [Voir la fiche](realisations/recherche/acta-bsv.qmd) -->
 
-## CV
+**Employée viticole** · CDD, Domaine du Colombier (73) · en cours
 
-::: {.a-completer}
-Le CV sera disponible au téléchargement ici prochainement.
-:::
+- Entretien et conduite du vignoble, travail occasionnel en cave.
+- Participation à la réflexion sur l'amélioration des pratiques culturales.
 
-<!-- Quand documents/cv.pdf est déposé dans le dépôt, remplace le bloc « CV » ci-dessus par :
-[Télécharger mon CV (PDF)](documents/cv.pdf){.btn .btn-primary}
--->
+**Inspectrice en santé des végétaux** · CDD, FREDON Auvergne-Rhône-Alpes (73) · 2026
+
+- Relevé de piégeage et examen visuel dans le cadre de la Surveillance des Organismes Réglementés et Émergents (SORE).
+- Prospection de la flavescence dorée en autonomie pour la lutte obligatoire.
+- Encadrement de groupes pour la recherche de la flavescence dorée dans les parcelles de vigne.
+
+**Technico-commerciale** · CDI, BIO3G l'Agronome (74) · 2026
+
+- Réalisation de diagnostics agronomiques et identification des besoins des exploitations.
+- Conseil technico-économique en biostimulants (agriculture et espaces verts).
+
+**Chargée de mission – Formalisation du processus d'analyse de risque dans le cadre du Bulletin de Santé du Végétal (BSV)** · Stage, Acta – les instituts techniques agricoles (69) · 2025
+
+- Création d'un outil formalisant le processus d'analyse de risque adapté au BSV.
+- Suivi sanitaire de plusieurs filières : maraîchage, grandes cultures, viticulture.
+- Collaboration avec les instituts techniques et les experts de la surveillance biologique.
+- Valorisation des résultats à la CIMA 2025 à Angers (49) et initiation d'un partenariat.
+
+**Porteuse de projet – Jeu sérieux lié à l'environnement** · Projet soutenu par Pépite, Statut National Étudiant-Entrepreneur (35 et 69) · 2024 – 2025
+
+**Cheffe de projet – Valorisation d'un outil d'aide à la détermination des maladies de la vigne** · Projet groupé et tutoré sur les bioagresseurs, Institut Agro (35) · 2024 – 2025
+
+- Adaptation du projet vers un outil interactif de vulgarisation en phytopathologie.
+
+**Conduite de projet groupé – Sélection des traits de résistance hydrique** · Projet de génétique tutoré sur le colza, INRAE du Rheu (35) · 2024
+
+**Chargée d'étude – Capacité de protection d'une nouvelle bactérie de biocontrôle** · Stage, Laboratoire de Phytopathologie Intégrée et Urbaine, AgroBioTech de Gembloux (Belgique) · 2024
+
+**Projet de recherche – Capacité du facteur de transcription LEAFY chez *M. polymorpha*** · Stage, Laboratoire de Physiologie Cellulaire et Végétale du CNRS, site du CEA à Grenoble (38) · 2023
+
+**Jardinière pour la ville** · CDD, Ville d'Annecy (74) · 2022
+
+**Parcours antérieur** : restauration, vente, assistante d'éducation · 2013 – 2021

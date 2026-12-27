@@ -5,24 +5,31 @@ description: "Compétences agronomiques, scientifiques, techniques, numériques 
 
 ## Compétences agronomiques
 
-::: {.a-completer}
-À compléter.
-:::
+- Surveillance biologique et protection intégrée des cultures (PIC)
+- Analyse de risque phytosanitaire (voir [mon mémoire à l'Acta](realisations/recherche/acta-bsv.qmd))
+- Interactions plantes-bioagresseurs
+- Agriculture durable, agroécologie, santé des sols et du végétal
+- Conseil technique agricole, diagnostics agronomiques et identification des besoins des exploitations
+- Conseil technico-économique en biostimulants
+- Certiphyto Conseil
 
 ## Compétences scientifiques
 
-::: {.a-completer}
-À compléter.
-:::
+- Veille scientifique, technique et réglementaire
+- Récolte et analyse des données
+- Expérience en laboratoire : biocontrôle bactérien, biologie moléculaire (stages à Gembloux et au CNRS)
+- Vulgarisation scientifique et technique
+- Rédaction technique
 
 ## Compétences techniques et numériques
 
-::: {.a-completer}
-À compléter.
-:::
+- Analyse de données : RStudio, FactoShiny
+- Bureautique : Pack Office, Zotero
+- Communication et création : Canva, Genially
 
 ## Compétences transversales
 
-::: {.a-completer}
-À compléter.
-:::
+- Gestion de projet, coordination multi-acteurs, travail en réseau
+- Animation de groupes de travail, pédagogie
+- Esprit d'initiative, autonomie
+- Langue : anglais (niveau B1)
