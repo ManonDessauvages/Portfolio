@@ -2,18 +2,27 @@
 title: "Mentions légales"
 ---
 
-## Éditrice du site
+## Éditrice du site et directrice de la publication
 
-Manon Dessauvages. Contact : *adresse de courriel à compléter*.
+Manon Dessauvages. Site personnel à vocation professionnelle (portfolio).
+Contact : voir la page [Contact](contact.qmd).
 
 ## Hébergement
 
-Site hébergé par GitHub Pages (GitHub, Inc.).
+Ce site est hébergé par GitHub Pages : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 (877) 448-4820.
 
-## Contenus
+## Propriété intellectuelle
 
-Les textes, visuels et documents de ce site sont ma propriété, sauf mention contraire. Toute reproduction nécessite mon accord.
+Les textes, schémas, visuels et documents de ce site sont ma propriété, sauf mention contraire. Les travaux réalisés en groupe ou pour des structures partenaires sont signalés comme tels. Toute reproduction nécessite mon accord préalable.
 
-::: {.a-completer}
-Page à vérifier et à compléter avant diffusion large du site.
-:::
+## Données personnelles
+
+Ce site ne comporte pas de formulaire et ne dépose pas de cookie.
+
+**Contact par courriel.** Si tu m'écris, ton adresse et ton message sont utilisés uniquement pour te répondre. Je les conserve le temps nécessaire au suivi de ta demande.
+
+**Mesure d'audience.** Ce site mesure sa fréquentation avec GoatCounter, un outil sans cookie qui ne collecte pas de données permettant de t'identifier. Les statistiques sont agrégées (pages consultées, provenance, type d'appareil) et ne servent qu'à connaître l'audience du site.
+
+**Tes droits.** Tu peux demander l'accès, la rectification ou la suppression des données que tu m'as transmises, ou t'opposer à leur traitement, en m'écrivant par courriel. Tu peux aussi introduire une réclamation auprès de la CNIL (cnil.fr).
+
+*Dernière mise à jour : décembre 2026.*

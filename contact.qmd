@@ -5,7 +5,25 @@ description: "Me contacter pour une candidature, une collaboration ou un échang
 
 Pour un échange professionnel, une candidature ou une collaboration :
 
-- **Courriel :** [manon.dessauvages74@gmail.com](mailto:manon.dessauvages74@gmail.com)
+```{=html}
+<ul>
+  <li><strong>Courriel :</strong>
+    <a href="#" id="courriel" data-u="manon.dessauvages74" data-d="gmail.com">Afficher l'adresse</a>
+    <noscript>manon.dessauvages74 [arobase] gmail [point] com</noscript>
+  </li>
+</ul>
+<script>
+document.getElementById("courriel").addEventListener("click", function (e) {
+  if (this.dataset.ok) { return; }
+  e.preventDefault();
+  var a = this.dataset.u + "@" + this.dataset.d;
+  this.textContent = a;
+  this.href = "mailto:" + a;
+  this.dataset.ok = "1";
+});
+</script>
+```
+
 - **LinkedIn :** [linkedin.com/in/manon-dessauvages](https://www.linkedin.com/in/manon-dessauvages)
 - **Téléphone :** communiqué sur demande
 - **Localisation :** Savoie (73)
