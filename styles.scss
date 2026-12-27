@@ -85,6 +85,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid $soutenu; outline-offse
 /* Espacement du bandeau vert sur l'accueil */
 body.accueil-portfolio .quarto-title-banner {
   margin-top: 30px;
+  margin-bottom: -30px;
 }
 
 /* Portrait à gauche du titre et du sous-titre */
