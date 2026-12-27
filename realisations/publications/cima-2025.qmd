@@ -7,7 +7,7 @@ annee: 2025
 projets: [acta-bsv]
 ---
 
-![Présentation orale à la CIMA 2025](../../images/Oral_CIMA-2025.png){fig-alt="Présentation orale à la CIMA 2025."}
+![Présentation orale à la CIMA 2025](../../images/Oral_CIMA-2025.png){width="50%" fig-align="center" fig-alt="Présentation orale à la CIMA 2025."}
 
 **Événement :** 14e Conférence internationale sur les maladies des plantes (CIMA – Végéphyl), Angers, 2 au 4 décembre 2025. Présentation du 3 décembre 2025.
 
