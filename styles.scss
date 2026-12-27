@@ -82,20 +82,20 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid $soutenu; outline-offse
 .rubrique p { margin: 0; font-size: .95rem; }
 .rubrique:hover { background: $pale; }
 
-/* Portrait dans le bandeau d'accueil */
+/* Portrait à gauche du titre et du sous-titre */
 body.accueil-portfolio .quarto-title-banner .quarto-title {
   position: relative;
-  width: fit-content;
-  max-width: 100%;
   min-height: 135px;
-  padding-right: 285px;
-  box-sizing: border-box;
+  padding-left: 185px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 body.accueil-portfolio .quarto-title-banner .quarto-title::after {
   content: "";
   position: absolute;
-  left: calc(100% - 135px);
+  left: 0;
   top: 50%;
   transform: translateY(-50%);
   width: 135px;
@@ -104,33 +104,20 @@ body.accueil-portfolio .quarto-title-banner .quarto-title::after {
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
-  background-color: $pale;
+  border: none;
   border-radius: 0;
-  border: 2px solid $prairie;
-  box-shadow: 0 3px 12px rgba(48, 58, 48, .12);
-  box-sizing: border-box;
+  box-shadow: none;
 }
 
-@media (max-width: 900px) {
-  body.accueil-portfolio .quarto-title-banner .quarto-title {
-    padding-right: 165px;
-  }
-}
-
+/* Adaptation sur mobile */
 @media (max-width: 700px) {
   body.accueil-portfolio .quarto-title-banner .quarto-title {
-    width: 100%;
-    min-height: 0;
-    padding-right: 0;
-    padding-top: 110px;
+    min-height: 90px;
+    padding-left: 105px;
   }
 
   body.accueil-portfolio .quarto-title-banner .quarto-title::after {
-    width: 95px;
-    height: 95px;
-    left: auto;
-    right: 0;
-    top: 0;
-    transform: none;
+    width: 90px;
+    height: 90px;
   }
 }
