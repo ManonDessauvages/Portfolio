@@ -32,9 +32,23 @@ Agronome spécialisée en santé du végétal : j’aime créer des liens entre 
 :::
 
 ::: {.acces}
-[Réalisations](realisations/index.qmd){.btn .btn-primary}
-[Voir mon parcours et mon CV](parcours.qmd){.btn .btn-outline}
-[Me contacter](contact.qmd){.btn .btn-outline}
+<a href="realisations/index.qmd"
+   class="btn btn-primary"
+   data-goatcounter-click="navigation-realisations">
+  Réalisations
+</a>
+
+<a href="parcours.qmd"
+   class="btn btn-outline"
+   data-goatcounter-click="navigation-parcours">
+  Voir mon parcours et mon CV
+</a>
+
+<a href="contact.qmd"
+   class="btn btn-outline"
+   data-goatcounter-click="navigation-contact">
+  Me contacter
+</a>
 :::
 
 ::: {.bloc-une}
