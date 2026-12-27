@@ -9,11 +9,12 @@ description: "Formation, expériences professionnelles et stages."
 
 **Master Biologie, Agrosciences — Parcours Adaptation, Protection, Valorisation du Végétal (APVV)** 2023 – 2025.
 Spécialité : Écologie des Interactions Plantes–Bioagresseurs (EIPB)
-Formation en co-accrédiattion entre l'université de Rennes 1 et l'Institut Agro Rennes-Angers. 
-• Écologie des bioagresseurs : dynamique des populations, épidémiologie et interactions multitrophiques.
-• Approches moléculaires et biochimiques : mécanismes d'immunité végétale, dialogue moléculaire plante–pathogène/ravageur.
-• Protection durable des cultures : stratégies de biocontrôle, biostimulation et réduction des intrants phytosanitaires.
-• Analyse de données omiques : initiation à la bioinformatique appliquée à la génomique et la métabolomique.
+Formation en co-accrédiattion entre l'université de Rennes 1 et l'Institut Agro Rennes-Angers.
+
+- Écologie des bioagresseurs : dynamique des populations, épidémiologie et interactions multitrophiques.
+- Approches moléculaires et biochimiques : mécanismes d'immunité végétale, dialogue moléculaire plante–pathogène/ravageur.
+- Protection durable des cultures : stratégies de biocontrôle, biostimulation et réduction des intrants phytosanitaires.
+- Analyse de données omiques : initiation à la bioinformatique appliquée à la génomique et la métabolomique.
 Diplôme permets délivrance directe d'un des Certiphyto.
 
 **Licence Sciences du Vivant et de la Terre (SVT)**
