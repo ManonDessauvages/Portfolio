@@ -32,6 +32,8 @@ Le Bulletin de Santé du Végétal (BSV) est un bulletin d'information gratuit d
 
 L'Acta, qui coordonne la rénovation du système d'information du « BSV 2.0 », a confié ce sujet de fin d'études dans le cadre du Master Biologie, Agrosciences (parcours Adaptation, Protection et Valorisation du Végétal, Institut Agro Rennes-Angers). Le mémoire a été soutenu le 25 juin 2025.
 
+![Évaluation du risque dans les BSV (Dessauvages et al., 2025)](../../images/figure-evaluation-risque-bsv.png){fig-alt="Schéma de l'évaluation du risque : autour du rédacteur du BSV, les données des parcelles du réseau, les observations externes, les données de piégeage, la météo et les outils d'aide à la décision conduisent à un niveau de risque, de « aucun » à « alerte »."}
+
 ## Ma contribution
 
 J'ai conduit les différentes étapes de ce travail, de l'état de l'art à la formalisation du livrable, avec l'appui de mes deux encadrants à l'Acta.
