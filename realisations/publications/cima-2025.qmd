@@ -5,6 +5,7 @@ description: "Communication orale sur la formalisation de l'analyse de risque da
 categories: [Communication]
 annee: 2025
 projets: [acta-bsv]
+lightbox: true
 ---
 
 ![Présentation orale à la CIMA 2025](../../images/Oral_CIMA-2025.png){width="50%" fig-align="center" fig-alt="Présentation orale à la CIMA 2025."}
