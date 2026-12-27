@@ -1,22 +1,23 @@
 ---
 title: "Formalisation du processus d'analyse de risque dans le cadre du Bulletin de Santé du Végétal"
+subtitle: "14e CIMA – Végéphyl, Angers · décembre 2025"
 description: "Article rédigé pour la 14e Conférence internationale sur les maladies des plantes (CIMA – Végéphyl, Angers, décembre 2025)."
 categories: [Article]
-annee: 2025          # l'année suffit si la date exacte est inconnue
+annee: 2025        
 projets: [acta-bsv]
-draft: true          # retire cette ligne quand la publication est relue et prête
 ---
 
 **Auteurs :** M. Dessauvages, M. Gayrard, F. Brun (Acta – les instituts techniques agricoles).
 
 ## Résumé
 
-Depuis 2009, le réseau d'épidémiosurveillance produit le Bulletin de Santé du Végétal (BSV), qui indique aux agriculteurs et aux conseillers le niveau de risque de chaque bioagresseur pertinent. Chaque semaine, les rédacteurs doivent analyser de nombreuses données en très peu de temps, alors que l'étape d'analyse de risque est peu outillée et sans méthode officielle partagée. L'étude propose un cadre méthodologique générique, fondé sur l'analyse des besoins et des contraintes des acteurs du BSV et d'experts, à partir de trois cas d'étude (vigne, maraîchage et grandes cultures).
+En France depuis 2009, le réseau d'épidémiosurveillance produit le Bulletin de Santé du Végétal (BSV), gratuit et publié régulièrement pour les principales cultures de chaque région. Il indique aux agriculteurs et conseillers le niveau de risque pour chaque bioagresseur pertinent. Depuis 2022, un travail d'homogénéisation des bulletins vise à réduire les fortes disparités régionales et entre filières. Chaque semaine, les rédacteurs de BSV doivent analyser un nombre important de données en un temps très court pour évaluer le risque. Or l'étape d'analyse de risque phytosanitaire, qui est au cœur du dispositif du BSV, n'est que très peu outillée, sans méthode officielle partagée. L'objectif de cette étude est de proposer un cadre méthodologique générique en se basant sur l'analyse des besoins et des contraintes des acteurs du BSV et d'experts. Basé sur 3 cas d'étude (vigne, maraîchage et grandes cultures), ce cadre doit pouvoir s'adapter aux spécificités des différentes filières végétales.
+
+![Évaluation du risque dans les BSV (Dessauvages et al., 2025)](../../images/figure-evaluation-risque-bsv.png){fig-alt="Schéma de l'évaluation du risque : autour du rédacteur du BSV, les données des parcelles du réseau, les observations externes, les données de piégeage, la météo et les outils d'aide à la décision conduisent à un niveau de risque, de « aucun » à « alerte »."}
 
 ## Ma contribution
 
-<!-- À valider ou ajuster par Manon -->
-Première autrice : rédaction de l'article à partir des résultats de mon mémoire de fin d'études, avec mes deux encadrants de l'Acta.
+Première autrice : rédaction de l'article à partir des résultats de mon mémoire de fin d'études et réalisation des figures propres à l'article, avec l'appui de mes deux encadrants de l'Acta.
 
 ## Accès
 
