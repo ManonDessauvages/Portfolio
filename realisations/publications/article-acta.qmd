@@ -3,21 +3,31 @@ title: "Formalisation du processus d'analyse de risque dans le cadre du Bulletin
 subtitle: "14e CIMA – Végéphyl, Angers · décembre 2025"
 description: "Article rédigé pour la 14e Conférence internationale sur les maladies des plantes (CIMA – Végéphyl, Angers, décembre 2025)."
 categories: [Article]
-annee: 2025        
+annee: 2025
 projets: [acta-bsv]
+lightbox: true
 ---
 
 **Auteurs :** M. Dessauvages, M. Gayrard, F. Brun (Acta – les instituts techniques agricoles).
 
 ## Résumé
 
-En France depuis 2009, le réseau d'épidémiosurveillance produit le Bulletin de Santé du Végétal (BSV), gratuit et publié régulièrement pour les principales cultures de chaque région. Il indique aux agriculteurs et conseillers le niveau de risque pour chaque bioagresseur pertinent. Depuis 2022, un travail d'homogénéisation des bulletins vise à réduire les fortes disparités régionales et entre filières. Chaque semaine, les rédacteurs de BSV doivent analyser un nombre important de données en un temps très court pour évaluer le risque. Or l'étape d'analyse de risque phytosanitaire, qui est au cœur du dispositif du BSV, n'est que très peu outillée, sans méthode officielle partagée. L'objectif de cette étude est de proposer un cadre méthodologique générique en se basant sur l'analyse des besoins et des contraintes des acteurs du BSV et d'experts. Basé sur 3 cas d'étude (vigne, maraîchage et grandes cultures), ce cadre doit pouvoir s'adapter aux spécificités des différentes filières végétales.
+En France depuis 2009, le réseau d'épidémiosurveillance produit le Bulletin de Santé du Végétal (BSV), gratuit et publié régulièrement pour les principales cultures de chaque région. Il indique aux agriculteurs et conseillers le niveau de risque pour chaque bioagresseur pertinent. Depuis 2022, un travail d'homogénéisation des bulletins vise à réduire les fortes disparités régionales et entre filières au niveau du processus et de sa forme. Chaque semaine, les rédacteurs de BSV doivent analyser un nombre important de données en un temps très court pour évaluer le risque. Or l'étape d'analyse de risque phytosanitaire, qui est au cœur du dispositif du BSV, n'est que très peu outillée, sans méthode officielle partagée. L'objectif de cette étude est de proposer un cadre méthodologique générique en se basant sur l'analyse des besoins et des contraintes des acteurs du BSV et d'experts. Basé sur 3 cas d'étude (vigne, maraîchage et grandes cultures), ce cadre doit pouvoir s'adapter aux spécificités des différentes filières végétales.
 
 ![Évaluation du risque dans les BSV (Dessauvages et al., 2025)](../../images/figure-evaluation-risque-bsv.png){fig-alt="Schéma de l'évaluation du risque : autour du rédacteur du BSV, les données des parcelles du réseau, les observations externes, les données de piégeage, la météo et les outils d'aide à la décision conduisent à un niveau de risque, de « aucun » à « alerte »."}
+
+**Mots-clés :** épidémiosurveillance, analyse de risque phytosanitaire, cadre méthodologique, analyse des besoins, bulletin de santé du végétal.
 
 ## Ma contribution
 
 Première autrice : rédaction de l'article à partir des résultats de mon mémoire de fin d'études et réalisation des figures propres à l'article, avec l'appui de mes deux encadrants de l'Acta.
+
+## Abstract
+
+In France since 2009, the epidemiological surveillance network has been producing the Plant Health Bulletin (BSV for “Bulletin de Santé du Végétal”), published regularly and freely accessible for the main crops in each region. It informs farmers and advisors of the level of risk for each relevant pest. Since 2022, work has been underway to standardize the bulletins, with the aim of reducing the major regional and crop disparities in terms of process and form. Every week, BSV editors have to analyze a large amount of data in a very short space of time to assess risk. However, the phytosanitary risk analysis stage, which is at the heart of the BSV system, is poorly equipped, with no official shared method. The aim of this study is to propose a generic methodological framework based on an analysis of the needs and constraints of BSV stakeholders and experts. Based on 3 case studies (vines, market gardening and field crops), this framework must be adaptable to the specificities of different crops.
+
+**Keywords:** epidemiological surveillance, phytosanitary risk analysis, methodological framework, needs analysis, plant health bulletin.
+
 
 ## Accès
 
