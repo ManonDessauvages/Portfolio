@@ -4,7 +4,7 @@ title: "Mentions légales"
 
 ## Éditrice du site et directrice de la publication
 
-Manon Dessauvages. Site personnel à vocation professionnelle (portfolio).
+Manon Dessauvages. Site personnel à vocation professionnelle, destiné à présenter mon parcours, mes compétences, mes expériences et mes réalisations.
 Contact : voir la page [Contact](contact.qmd).
 
 ## Hébergement
@@ -13,16 +13,18 @@ Ce site est hébergé par GitHub Pages : GitHub, Inc., 88 Colin P. Kelly Jr. Str
 
 ## Propriété intellectuelle
 
-Les textes, schémas, visuels et documents de ce site sont ma propriété, sauf mention contraire. Les travaux réalisés en groupe ou pour des structures partenaires sont signalés comme tels. Toute reproduction nécessite mon accord préalable.
+Les textes, schémas et visuels originaux présentés sur ce site sont mes créations, sauf mention contraire. Les travaux réalisés en groupe, dans le cadre de stages ou pour des structures partenaires sont identifiés comme tels. Les documents, images et ressources appartenant à des tiers restent la propriété de leurs auteurs ou titulaires respectifs.
+
+Toute reproduction ou réutilisation de mes créations nécessite mon autorisation préalable.
 
 ## Données personnelles
 
-Ce site ne comporte pas de formulaire et ne dépose pas de cookie.
+Ce site ne comporte aucun formulaire de collecte et n'utilise pas de cookies à des fins de suivi des visiteurs.
 
-**Contact par courriel.** Si tu m'écris, ton adresse et ton message sont utilisés uniquement pour te répondre. Je les conserve le temps nécessaire au suivi de ta demande.
+**Contact par courriel.** Lorsque vous me contactez par courriel, votre adresse électronique et le contenu de votre message sont utilisés uniquement pour traiter votre demande et vous répondre. Ces informations sont conservées pendant la durée nécessaire au suivi de l'échange, puis supprimées.
 
-**Mesure d'audience.** Ce site mesure sa fréquentation avec GoatCounter, un outil sans cookie qui ne collecte pas de données permettant de t'identifier. Les statistiques sont agrégées (pages consultées, provenance, type d'appareil) et ne servent qu'à connaître l'audience du site.
+**Mesure d'audience.** Ce site utilise GoatCounter pour mesurer sa fréquentation. Cet outil fonctionne sans déposer de cookies sur le navigateur des visiteurs. Il ne conserve pas les adresses IP ni les informations complètes du navigateur dans sa base de données. Les statistiques sont enregistrées sous forme agrégée et peuvent notamment concerner les pages consultées, le navigateur, le système d'exploitation et la localisation approximative. Elles sont utilisées uniquement pour suivre la fréquentation du site.
 
-**Tes droits.** Tu peux demander l'accès, la rectification ou la suppression des données que tu m'as transmises, ou t'opposer à leur traitement, en m'écrivant par courriel. Tu peux aussi introduire une réclamation auprès de la CNIL (cnil.fr).
+**Vos droits.** Conformément à la réglementation sur la protection des données personnelles, vous pouvez demander l'accès aux données que vous m'avez transmises, leur rectification ou leur suppression, ainsi que, dans les conditions prévues par la réglementation, la limitation de leur traitement ou vous y opposer. Pour exercer vos droits, vous pouvez me contacter par courriel. Vous pouvez également adresser une réclamation à la [CNIL](https://www.cnil.fr).
 
 *Dernière mise à jour : décembre 2026.*
