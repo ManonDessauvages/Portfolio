@@ -46,3 +46,4 @@ format:
     theme: [cosmo, styles.scss]
     toc: false
     smooth-scroll: true
+    include-in-header: goatcounter.html
