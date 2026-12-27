@@ -1,3 +1,4 @@
+
 ---
 title: "Contact"
 description: "Me contacter pour une candidature, une collaboration ou un échange professionnel."
@@ -20,12 +21,16 @@ document.getElementById("courriel").addEventListener("click", function (e) {
   this.textContent = a;
   this.href = "mailto:" + a;
   this.dataset.ok = "1";
+
+  // Suivi GoatCounter du clic ouvrant le logiciel de messagerie
+  this.setAttribute("data-goatcounter-click", "contact-email");
 });
 </script>
 ```
 
-- **LinkedIn :** [linkedin.com/in/manon-dessauvages](https://www.linkedin.com/in/manon-dessauvages)
+- **LinkedIn :** [linkedin.com/in/manon-dessauvages](https://www.linkedin.com/in/manon-dessauvages){data-goatcounter-click="contact-linkedin"}
 - **Téléphone :** communiqué sur demande
 - **Localisation :** Savoie (73)
 
-[Télécharger mon CV (PDF)](documents/cv.pdf){.btn .btn-outline}
+[Télécharger mon CV (PDF)](documents/cv.pdf){.btn .btn-outline data-goatcounter-click="telechargement-cv"}
+
