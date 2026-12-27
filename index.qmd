@@ -1,5 +1,6 @@
 ---
 title: "Manon Dessauvages"
+body-classes: accueil-portfolio
 subtitle: "AGRONOMIE · SANTÉ DU VÉGÉTAL · CONSEIL"
 title-block-banner: "#E7EEDC"
 title-block-banner-color: "#303A30"
