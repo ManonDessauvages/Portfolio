@@ -86,7 +86,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid $soutenu; outline-offse
 body.accueil-portfolio .quarto-title-banner .quarto-title {
   position: relative;
   min-height: 135px;
-  padding-left: 185px;
+  padding-left: 165px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -98,8 +98,8 @@ body.accueil-portfolio .quarto-title-banner .quarto-title::after {
   left: 0;
   top: 50%;
   transform: translateY(-50%);
-  width: 135px;
-  height: 135px;
+  width: 160px;
+  height: 160px;
   background-image: url("images/Photo Présentation.jpeg");
   background-size: contain;
   background-position: center;
@@ -115,6 +115,12 @@ body.accueil-portfolio .quarto-title-banner .quarto-title::after {
     min-height: 90px;
     padding-left: 105px;
   }
+
+  body.accueil-portfolio .quarto-title-banner .quarto-title::after {
+    width: 90px;
+    height: 90px;
+  }
+}
 
   body.accueil-portfolio .quarto-title-banner .quarto-title::after {
     width: 90px;
