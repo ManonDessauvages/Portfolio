@@ -11,6 +11,11 @@
     var nom = decodeURIComponent(href.split(/[?#]/)[0].split("/").pop());
     window.goatcounter.count({ path: "document/" + nom, title: "Document : " + nom, event: true });
   }
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      if (/\.pdf($|[?#])/i.test(a.getAttribute("href") || "")) { a.target = "_blank"; a.rel = "noopener"; }
+    });
+  });
   document.addEventListener("click", suivre);
   document.addEventListener("auxclick", suivre);
 })();
