@@ -40,6 +40,8 @@ website:
     right:
       - text: "Mentions légales"
         href: mentions-legales.qmd
+      - text: "Toutes les réalisations"
+        href: realisations/toutes.qmd
 
 format:
   html:
