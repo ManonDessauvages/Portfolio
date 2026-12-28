@@ -1,0 +1,27 @@
+---
+title: "Toutes les réalisations"
+description-meta: "Liste complète de mes projets et productions, avec leur année et leur catégorie."
+listing:
+  id: liste
+  contents:
+    - "recherche/*.qmd"
+    - "conseil/*.qmd"
+    - "innovation/*.qmd"
+    - "publications/*.qmd"
+    - "!*/index.qmd"
+  type: table
+  sort: "annee desc"
+  categories: true
+  fields: [annee, title, categories]
+  field-display-names:
+    annee: "Année"
+    title: "Titre"
+    categories: "Catégorie"
+---
+
+::: {.bloc-vide}
+Les premières réalisations seront publiées prochainement.
+:::
+
+::: {#liste}
+:::
