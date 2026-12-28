@@ -1,8 +1,10 @@
 ---
 title: "Réalisations"
-description: "Mes projets et productions, regroupés en quatre rubriques."
+description-meta: "Projets et expériences enrichissantes."
 toc: false
 ---
+
+Projets et expériences enrichissantes. [Tout voir.](toutes.qmd)
 
 ::: {.rubriques}
 
