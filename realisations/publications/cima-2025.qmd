@@ -15,12 +15,15 @@ lightbox: true
 ## Contenu de la présentation
 
 **Contexte.** 
+
 Le Bulletin de Santé du Végétal (BSV) est un bulletin public qui informe sur le niveau de risque lié aux bioagresseurs observés dans la région. Pour les organismes nuisibles non réglementés, le nombre de couples bioagresseurs-cultures est très élevé, et aucune méthode formalisée n'encadre l'analyse de risque. 
 
 **Problématique.** 
-Comment établir un cadre qui formalise ce processus, de façon spécifique aux BSV ?
+
+Comment établir un cadre qui formalise le processus d'analyse de risque, de façon spécifique aux BSV ?
 
 **Méthode.** 
+
 Une démarche qualitative et itérative en trois étapes (compréhension du réseau, analyse des filières et des méthodes existantes, élaboration du cadre), fondée sur la bibliographie, 18 entretiens semi-directifs (6 experts de l'analyse de risque, 12 acteurs du BSV) et suivis de terrain pour 3 filières : Viticulture, grandes cultures et maraîchage.
 
 **Résultats.**
@@ -31,6 +34,7 @@ Une démarche qualitative et itérative en trois étapes (compréhension du rés
 - Trois indicateurs majeurs (pression observée, prévisions météorologiques, conditions favorables au bioagresseur) et quatorze indicateurs secondaires, pour préciser l'analyse et aiguiller les cas complexes.
 
 **Discussion et perspectives.** 
+
 Le cadre a été testé une première fois par des acteurs du BSV puis revisité. Restent à vérifier sa représentativité et son adaptation à toutes les filières. Pour le déployer : le tester plus largement, le partager, et l'accompagner d'outils complémentaires (fiches bioagresseurs, formation, contribution au système d'information « BSV 2.0 » : collecte des observations et aide à la rédaction du bulletin).
 
 ## Ma contribution
