@@ -15,15 +15,17 @@ Pour un échange professionnel, une candidature ou une collaboration :
 </ul>
 <script>
 document.getElementById("courriel").addEventListener("click", function (e) {
-  if (this.dataset.ok) { return; }
-  e.preventDefault();
-  var a = this.dataset.u + "@" + this.dataset.d;
-  this.textContent = a;
-  this.href = "mailto:" + a;
-  this.dataset.ok = "1";
-
-  // Suivi GoatCounter du clic ouvrant le logiciel de messagerie
-  this.setAttribute("data-goatcounter-click", "contact-email");
+  var gc = window.goatcounter;
+  if (!this.dataset.ok) {
+    e.preventDefault();
+    var a = this.dataset.u + "@" + this.dataset.d;
+    this.textContent = a;
+    this.href = "mailto:" + a;
+    this.dataset.ok = "1";
+    if (gc && gc.count) { gc.count({ path: "contact-email-affichage", title: "Contact : adresse affichée", event: true }); }
+    return;
+  }
+  if (gc && gc.count) { gc.count({ path: "contact-email-ouverture", title: "Contact : clic sur l'adresse", event: true }); }
 });
 </script>
 ```
