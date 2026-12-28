@@ -1,2 +1,17 @@
 <script data-goatcounter="https://manondessauvages.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  function suivre(e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || a.hasAttribute("data-goatcounter-click")) { return; }
+    var href = a.getAttribute("href") || "";
+    if (!/\.pdf($|[?#])/i.test(href)) { return; }
+    if (!window.goatcounter || typeof window.goatcounter.count !== "function") { return; }
+    var nom = decodeURIComponent(href.split(/[?#]/)[0].split("/").pop());
+    window.goatcounter.count({ path: "document/" + nom, title: "Document : " + nom, event: true });
+  }
+  document.addEventListener("click", suivre);
+  document.addEventListener("auxclick", suivre);
+})();
+</script>
