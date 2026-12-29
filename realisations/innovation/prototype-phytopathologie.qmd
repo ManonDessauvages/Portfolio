@@ -1,0 +1,56 @@
+---
+title: "Création d'un prototype pour découvrir la phytopathologie"
+subtitle: "Outil pédagogique interactif : cahier des charges et prototype"
+description: "Adaptation de l'outil de détermination des maladies de la vigne en un outil interactif de vulgarisation en phytopathologie, avec cahier des charges et prototype."
+categories: [Innovation et conception d'outils]
+ordre: 2
+annee: 2024
+statut: "En préparation"
+structure: "Master APVV – Institut Agro Rennes-Angers (projet professionnel)"
+# ---- Bloc technique : ne pas modifier ----
+listing:
+  - id: pubs
+    contents: "../publications/*.qmd"
+    include:
+      projets: auto
+    type: table
+    sort: "annee desc"
+    sort-ui: false
+    filter-ui: false
+    fields: [annee, title, categories]
+    field-display-names:
+      annee: "Année"
+      title: "Titre"
+      categories: "Type"
+---
+
+## Contexte
+
+Projet professionnel du Master 2 APVV (parcours Écologie des interactions plantes-bioagresseurs), mené à l'automne 2024 à la demande d'une enseignante-chercheuse de l'Institut Agro. Il prolonge l'outil de détermination des maladies de la vigne : l'objectif est de faire découvrir la phytopathologie aux étudiants de L3 et de M1, puis, à terme, à tous les étudiants de biologie végétale. Le projet a été accompagné par des ingénieures pédagogiques de l'Institut Agro, avec des rendez-vous réguliers.
+
+## Ma contribution
+
+Cheffe de projet, j'ai conduit l'adaptation de l'outil de détermination des maladies de la vigne en un outil interactif de vulgarisation en phytopathologie, au sein d'un groupe de trois étudiants.
+
+## Méthodologie
+
+1. **Lancement et parties prenantes** : cadrage avec la commanditaire et les ingénieures pédagogiques.
+2. **État de l'art** : étude comparative des outils de diagnostic existants (par exemple Ephytia et Plant Parent), qui a montré qu'un nouvel outil d'aide au diagnostic n'apporterait pas de valeur ajoutée aux professionnels, mais répondrait à un besoin pédagogique ; questionnaire auprès des étudiants ; définition des compétences à travailler.
+3. **Prototype** : scénario et maquette de l'interface du jeu (PowerPoint).
+
+## Résultats et état d'avancement
+
+- Un **cahier des charges** (rapport de 38 pages, décembre 2024) et un **prototype** de scénario : l'utilisateur choisit la parcelle, la saison et le climat, observe les stades phénologiques puis les symptômes sur les organes, et aboutit à une fiche maladie.
+- Un **podcast** de valorisation du projet.
+- **Statut :** le développement du jeu n'est pas engagé. La faisabilité technique et le financement restent à étudier (business plan, test du prototype auprès du public cible), et la reprise du projet est envisagée par les promotions suivantes du master.
+
+## Ressources
+
+- [Présentation orale du projet (PDF, 24 diapositives)](../../documents/oral-serious-game-2024.pdf)
+
+::: {.bloc-pubs}
+## Publications et communications associées
+
+::: {#pubs}
+:::
+:::
