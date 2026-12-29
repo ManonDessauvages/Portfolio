@@ -3,7 +3,7 @@ title: "Podcast « Les Inspirantes »"
 description: "Participation à un podcast autour du projet tutoré."
 categories: [Podcast]
 annee: 2024      # année seule : suffisant si la date exacte est inconnue
-projets: [oad-vigne, serious-game]
+projets: [oad-vigne, prototype-phytopathologie]
 draft: true
 ---
 
