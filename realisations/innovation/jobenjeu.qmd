@@ -1,0 +1,52 @@
+---
+title: "JobEnJeu"
+subtitle: "Jeu sérieux lié à l'environnement · projet soutenu par Pépite"
+description: "Jeu sérieux lié à l'environnement, porté dans le cadre du Statut National Étudiant-Entrepreneur."
+categories: [Innovation et conception d'outils]
+ordre: 3
+annee: 2025
+periode: "2024 – 2025"
+structure: "Pépite – Statut National Étudiant-Entrepreneur (Ille-et-Vilaine et Rhône)"
+draft: true          # retire cette ligne quand la fiche est prête à être publiée
+# statut: "En cours"          # Terminé · En cours · En préparation
+# ---- Bloc technique : ne pas modifier ----
+listing:
+  - id: pubs
+    contents: "../publications/*.qmd"
+    include:
+      projets: auto
+    type: table
+    sort: "annee desc"
+    sort-ui: false
+    filter-ui: false
+    fields: [annee, title, categories]
+    field-display-names:
+      annee: "Année"
+      title: "Titre"
+      categories: "Type"
+---
+
+## Contexte
+
+*À compléter : l'idée de départ, le public visé et l'objectif du jeu.*
+
+## Ma contribution
+
+Porteuse du projet, accompagnée par Pépite dans le cadre du Statut National Étudiant-Entrepreneur.
+
+*À compléter : ce que tu as concrètement fait (conception, scénario, recherche de partenaires, dossier, présentation…).*
+
+## Méthodologie
+
+*À compléter.*
+
+## Résultats et état d'avancement
+
+*À compléter.*
+
+::: {.bloc-pubs}
+## Publications et communications associées
+
+::: {#pubs}
+:::
+:::
